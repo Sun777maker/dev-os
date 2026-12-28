@@ -1,0 +1,12 @@
+# Netlify build settings. The Next.js app lives in the contractiq/ subfolder.
+[build]
+  base = "contractiq"
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Netlify's Next.js runtime: serves pages, API routes and middleware.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
